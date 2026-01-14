@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SaaS Pricing Tool | Core JS Project</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Simple, Scaleable Pricing</h1>
+        <p>Choose the plan that's right for your business growth.</p>
+      </header>
+
+      <div class="card">
+        <div class="card-header">
+          <span id="view-count" class="view-text">100K PAGEVIEWS</span>
+          <div class="price-container">
+            <span id="price-display" class="price-value">$16.00</span>
+            <span class="price-unit">/ month</span>
+          </div>
+        </div>
+
+        <div class="slider-wrapper">
+          <input
+            type="range"
+            min="0"
+            max="4"
+            value="2"
+            class="slider"
+            id="price-slider"
+          />
+        </div>
+
+        <div class="billing-container">
+          <span>Monthly Billing</span>
+          <button id="billing-toggle" class="toggle-btn">
+            <div id="toggle-circle" class="circle"></div>
+          </button>
+          <div class="yearly-box">
+            <span>Yearly Billing</span>
+            <span class="discount-badge">25% discount</span>
+          </div>
+        </div>
+
+        <hr />
+
+        <div class="card-footer">
+          <ul class="features">
+            <li>✓ Unlimited websites</li>
+            <li>✓ 100% data ownership</li>
+            <li>✓ Email support</li>
+          </ul>
+          <button class="cta-btn">Start my trial</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
